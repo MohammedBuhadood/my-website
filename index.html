@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Golden Fork is a modern restaurant in Bahrain offering elegant dining, delicious meals, and a warm atmosphere." />
+  <meta name="keywords" content="restaurant, Bahrain, food, modern restaurant, Golden Fork">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <title>Golden Fork | Modern Restaurant</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="images/hero.jpg" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">Golden Fork</div>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Welcome to Golden Fork</h1>
+        <p>
+          A modern restaurant with elegant dining, rich flavors, and a warm atmosphere designed for memorable moments.
+        </p>
+        <a href="#menu" class="btn">Explore Menu</a>
+      </div>
+    </section>
+
+        <!-- About Section + Media -->
+    <section id="about" class="section about-section">
+      <div class="section-title">
+        <h2>About Us</h2>
+        <p>Modern taste, elegant design, and a warm dining experience</p>
+      </div>
+
+      <div class="about-top">
+        <div class="about-text-card">
+          <h3>Elegant Dining with a Modern Touch</h3>
+          <p>
+            Golden Fork is a modern restaurant that offers a variety of delicious meals in a calm and stylish setting.
+            Our goal is to create a dining experience that combines quality food, beautiful presentation, and comfort.
+          </p>
+          <p>
+            We serve popular dishes, fresh ingredients, and carefully prepared desserts to satisfy different tastes.
+            Whether you visit for lunch, dinner, or a special occasion, Golden Fork is designed to give you a memorable experience.
+          </p>
+        </div>
+
+        <figure class="about-image-card">
+  <img src="images/hero.jpg" alt="Elegant dining table setup inside Golden Fork restaurant" />
+  
+  <div class="image-overlay">
+    <p>Elegant atmosphere with warm lighting</p>
+  </div>
+</figure>
+      </div>
+
+      <div class="media-showcase">
+        <div class="video-card">
+          <div class="card-head">
+            <h3>Inside Golden Fork</h3>
+            <span>Dining Experience</span>
+          </div>
+
+          <div class="video-frame">
+            <video controls poster="images/hero.jpg">
+              <source src="video/restaurant.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+
+        <div class="mini-experience-card">
+          <button id="audioToggle" class="audio-toggle" type="button" aria-label="Play restaurant audio">
+            ▶ Play Ambience
+          </button>
+
+          <audio id="restaurantAudio">
+            <source src="audio/restaurant-music.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+          </audio>
+
+          <div class="progress-box">
+            <p>Customer Satisfaction</p>
+            <progress value="92" max="100"></progress>
+          </div>
+
+          <details class="details-card">
+            <summary>Read more about our atmosphere</summary>
+            <p>
+              Golden Fork focuses on warm colors, clean spacing, elegant presentation, and smooth navigation
+              to create a comfortable and memorable user experience.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <!-- Menu Section + Offers -->
+    <section id="menu" class="section menu-section">
+      <div class="section-title">
+        <h2>Our Menu</h2>
+        <p>Enjoy our carefully selected dishes and special offers</p>
+      </div>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active-filter" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="main">Main Dishes</button>
+        <button class="filter-btn" data-filter="light">Light Meals</button>
+        <button class="filter-btn" data-filter="dessert">Desserts</button>
+      </div>
+
+      <div class="menu-container">
+        <article class="menu-card" data-category="main">
+          <img src="images/steak.jpg" alt="Grilled Steak dish served at Golden Fork" />
+          <div class="menu-info">
+            <h3>Grilled Steak</h3>
+            <span>8.500 BHD</span>
+            <p>Juicy grilled steak served with rich flavor and a modern presentation.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="main">
+          <img src="images/pasta.jpg" alt="Creamy Pasta dish served at Golden Fork" />
+          <div class="menu-info">
+            <h3>Creamy Pasta</h3>
+            <span>5.800 BHD</span>
+            <p>Soft pasta in a creamy sauce, perfect for a warm and satisfying meal.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="main">
+          <img src="images/burger.jpg" alt="Chicken Burger served at Golden Fork" />
+          <div class="menu-info">
+            <h3>Chicken Burger</h3>
+            <span>4.900 BHD</span>
+            <p>Crispy and flavorful chicken burger served in a soft fresh bun.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="main">
+          <img src="images/pizza.jpg" alt="Margherita Pizza served at Golden Fork" />
+          <div class="menu-info">
+            <h3>Margherita Pizza</h3>
+            <span>6.200 BHD</span>
+            <p>A classic pizza with fresh cheese, tomato sauce, and a balanced taste.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="light">
+          <img src="images/salad.jpg" alt="Caesar Salad served at Golden Fork" />
+          <div class="menu-info">
+            <h3>Caesar Salad</h3>
+            <span>3.700 BHD</span>
+            <p>A fresh salad made with crisp lettuce, crunchy toppings, and light dressing.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="dessert">
+          <img src="images/cake.jpg" alt="Chocolate Lava Cake dessert served at Golden Fork" />
+          <div class="menu-info">
+            <h3>Chocolate Lava Cake</h3>
+            <span>3.900 BHD</span>
+            <p>A rich chocolate dessert with a soft center that melts in every bite.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="offers-strip">
+        <div class="offer-card">
+          <h3>Lunch Deal</h3>
+          <p>Any main dish with a fresh drink for only <strong>6.900 BHD</strong>.</p>
+        </div>
+
+        <div class="offer-card">
+          <h3>Dessert Time</h3>
+          <p>Order two desserts and get <strong>20% off</strong> every Thursday.</p>
+        </div>
+
+        <div class="offer-card">
+          <h3>Family Night</h3>
+          <p>Selected meals at special prices every weekend.</p>
+        </div>
+      </div>
+
+            <div class="quiz-wrapper">
+        <div class="quiz-header">
+          <h3>Golden Fork Quick Quiz</h3>
+          <p>Choose the best answer below.</p>
+        </div>
+
+        <div class="quiz-card">
+          <p class="quiz-question">
+            Which section of our menu is best for someone who wants something sweet?
+          </p>
+
+          <div class="quiz-options">
+            <button class="quiz-option" data-answer="wrong" type="button">Main Dishes</button>
+            <button class="quiz-option" data-answer="wrong" type="button">Light Meals</button>
+            <button class="quiz-option" data-answer="correct" type="button">Desserts</button>
+          </div>
+
+          <p id="quiz-feedback" class="quiz-feedback"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="section-title">
+        <h2>Contact Us</h2>
+        <p>Get in touch with Golden Fork</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-details">
+          <h3>Let’s Talk</h3>
+          <p>
+            We are always happy to hear from our customers. Contact us for reservations, questions, or special events.
+          </p>
+
+          <div class="contact-item">
+            <span>Email</span>
+            <p>info@goldenfork.com</p>
+          </div>
+
+          <div class="contact-item">
+            <span>Phone</span>
+            <p>+973 3333 4455</p>
+          </div>
+
+          <div class="contact-item">
+            <span>Instagram</span>
+            <p>@goldenforkbh</p>
+          </div>
+
+          <div class="contact-item">
+            <span>Location</span>
+            <p>Manama, Bahrain</p>
+          </div>
+
+          <div class="contact-item">
+            <span>Opening Hours</span>
+            <p>12:00 PM - 11:00 PM</p>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Send a Message</h3>
+
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" />
+          <small class="error-message" id="nameError"></small>
+
+          <label for="email">Your Email</label>
+          <input type="email" id="email" placeholder="Enter your email" />
+          <small class="error-message" id="emailError"></small>
+
+          <label for="message">Your Message</label>
+          <textarea id="message" rows="5" placeholder="Write your message"></textarea>
+          <small class="error-message" id="messageError"></small>
+
+          <button type="submit" class="btn form-btn">Send Message</button>
+          <p id="formSuccess" class="success-message"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Back to top button -->
+  <button id="topBtn" title="Go to top">↑</button>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Golden Fork. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
